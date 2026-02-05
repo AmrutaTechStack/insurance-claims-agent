@@ -155,6 +155,10 @@ API Response
 
 ✅ Screenshots demonstrate the working API and response.
 
+## 🤖 AI-assisted Coding
+- Used ChatGPT to plan project structure, design workflow, and write initial code snippets.
+- Used GitHub Copilot to accelerate service and controller implementation.
+
 🚀 Future Improvements
 
 OCR support for scanned PDFs
