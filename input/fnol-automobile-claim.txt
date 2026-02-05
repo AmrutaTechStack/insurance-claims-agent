@@ -1,0 +1,16 @@
+Policy Number:
+Policyholder Name: Anush Kumar
+
+Effective Dates: 01-01-2025 to 01-01-2026
+Date: 04-02-2026
+Time: 10:30 AM
+Location: Bangalore
+Description: Minor accident while parking
+
+Asset Type: Car
+Asset ID: KA01AB1234
+Estimated Damage: 15000
+
+Claim Type: vehicle
+Attachments: photos
+Initial Estimate: 15000
