@@ -35,6 +35,7 @@ This design keeps the application simple while allowing easy future migration to
 - Swagger / OpenAPI (springdoc)
 
 ## 📂 Project Structure
+```
 insurance-claims-agent/
 │
 ├── src/
@@ -66,7 +67,7 @@ insurance-claims-agent/
 │
 ├── pom.xml
 └── README.md
-
+```
 > ✅ Both TXT and PDF files can be used for testing.
 
 ## 📑 Fields Extracted
